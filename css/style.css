@@ -345,3 +345,22 @@ h1, h2, h3,
     .arrow-left { left: -10px; }
     .arrow-right { right: -10px; }
 }
+
+/* Khusus blok draf yang ditandai: turun lurus ke bawah & sejajar garis kiri logo */
+.draft-column {
+    max-width: 580px;
+    margin-left: 115px;
+    margin-right: auto;
+    text-align: left;
+}
+
+.draft-column ul {
+    padding-left: 20px;
+}
+
+@media (max-width: 900px) {
+    .draft-column {
+        max-width: 100%;
+        margin-left: 0;
+    }
+}
