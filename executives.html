@@ -28,18 +28,20 @@
             font-size: 1.6rem;
             margin-top: 0;
             margin-bottom: 20px;
+            margin-left: 0 !important;
             font-weight: 800;
             text-align: left !important;
             width: auto !important;
             display: inline-block;
         }
 
-        /* Layout 2 kolom: kiri kartu eksekutif, kanan info & featured video */
+        /* Layout 2 kolom: bergeser ke kanan sementara h1 tetap di posisinya */
         .exec-page-layout {
             display: flex;
             align-items: flex-start;
             gap: 48px;
-            width: 100%;
+            width: fit-content;
+            margin-left: 75px;
         }
 
         /* Kolom Kiri: Daftar kartu eksekutif */
@@ -221,6 +223,8 @@
             .exec-page-layout {
                 flex-direction: column;
                 gap: 32px;
+                width: 100%;
+                margin-left: 0;
             }
             .exec-left-column,
             .exec-right-column {
