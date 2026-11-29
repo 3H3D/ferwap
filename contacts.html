@@ -8,9 +8,9 @@
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
-        /* Wrapper utama lurus ke bawah sejajar logo & ukuran teks ringkas */
+        /* Wrapper utama lurus ke bawah sejajar logo & lebar teks dibatasi */
         main.legal-container {
-            max-width: 780px !important;
+            max-width: 540px !important;
             width: 100% !important;
             margin-top: 65px !important;
             margin-bottom: 70px !important;
@@ -33,41 +33,40 @@
         }
         main.legal-container > p {
             margin-top: 0;
-            margin-bottom: 22px;
+            margin-bottom: 24px;
             font-size: 0.78rem;
             line-height: 1.55;
             color: #a1a1aa;
+            max-width: 480px;
             text-align: left !important;
         }
-        .contact-box {
-            background-color: #18181b;
-            border: 1px solid #27272a;
-            border-radius: 6px;
-            padding: 16px 18px;
-            margin-bottom: 14px;
-            transition: background-color 0.2s ease;
+
+        /* Tanpa balok kotak latar belakang, langsung di atas latar hitam polos */
+        .contact-item {
+            background: transparent;
+            border: none;
+            padding: 0;
+            margin-bottom: 22px;
+            max-width: 480px;
         }
-        .contact-box:hover {
-            background-color: #202023;
-        }
-        .contact-box h3 {
+        .contact-item h3 {
             color: #ffffff;
             font-size: 0.88rem;
             margin-top: 0;
-            margin-bottom: 6px;
+            margin-bottom: 5px;
             font-weight: 700;
             display: flex;
             align-items: center;
             gap: 8px;
             text-align: left !important;
         }
-        .contact-box h3 i {
+        .contact-item h3 i {
             color: #e60000;
-            font-size: 0.82rem;
+            font-size: 0.8rem;
         }
-        .contact-box p {
+        .contact-item p {
             margin-top: 0;
-            margin-bottom: 12px;
+            margin-bottom: 10px;
             font-size: 0.76rem;
             line-height: 1.55;
             color: #a1a1aa;
@@ -78,7 +77,7 @@
             background-color: #e60000;
             color: #ffffff !important;
             text-decoration: none;
-            padding: 7px 14px;
+            padding: 6px 14px;
             border-radius: 4px;
             font-size: 0.72rem;
             font-weight: 700;
@@ -107,6 +106,10 @@
                 margin-top: 40px !important;
                 margin-left: 0 !important;
                 padding: 0 20px !important;
+            }
+            main.legal-container > p,
+            .contact-item {
+                max-width: 100%;
             }
         }
     </style>
@@ -160,24 +163,24 @@
         <h1>Contacts</h1>
         <p>Get in touch with Ferwap Music Entertainment management team for business inquiries, demo submissions, licensing, and media relations.</p>
 
-        <!-- Kotak Kontak 1: Umum & Manajemen -->
-        <div class="contact-box">
+        <!-- Bagian 1: Umum & Manajemen -->
+        <div class="contact-item">
             <h3><i class="fa-solid fa-envelope"></i> Official Management &amp; Demo Submissions</h3>
-            <p>For general label inquiries, artist management, metadata administration, and sending private streaming demo proposals (SoundCloud/Google Drive).</p>
+            <p>For general label inquiries, artist management, metadata administration, and private demo proposals.</p>
             <a href="https://talent.ferwap.com" class="btn-contact">DEMO</a>
         </div>
 
-        <!-- Kotak Kontak 2: Perizinan / Licensing -->
-        <div class="contact-box">
+        <!-- Bagian 2: Perizinan / Licensing -->
+        <div class="contact-item">
             <h3><i class="fa-solid fa-file-contract"></i> Licensing &amp; Synchronization</h3>
             <p>For official synchronization permissions, media commercial use, and catalog licensing requests.</p>
             <a href="mailto:ferwapmusic.info@gmail.com" class="btn-contact">REQUEST LICENSING &raquo;</a>
         </div>
 
-        <!-- Kotak Kontak 3: Sosial Media -->
-        <div class="contact-box">
+        <!-- Bagian 3: Sosial Media -->
+        <div class="contact-item">
             <h3><i class="fa-solid fa-share-nodes"></i> Social Media &amp; Community</h3>
-            <p>Connect and stay updated with our official artist releases and announcements across social networks:</p>
+            <p>Stay updated with our official artist releases and announcements across social networks:</p>
             <p class="contact-social-links" style="margin-bottom: 0;">
                 <a href="https://www.facebook.com/ferwapmusic" target="_blank"><i class="fa-brands fa-facebook-f"></i> Facebook</a>
                 <a href="https://www.instagram.com/ferwapmusic" target="_blank"><i class="fa-brands fa-instagram"></i> Instagram</a>
