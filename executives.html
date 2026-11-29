@@ -4,35 +4,50 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Executives - Ferwap Music</title>
-    <link rel="icon" type="image/jpeg" href="ferwap.png">
+    <link rel="icon" type="image/png" href="ferwap.png">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
-        .legal-container {
-            max-width: 1200px;
-            margin: 40px auto;
-            padding: 0 20px;
+        /* Gaya kolom draf agar turun lurus rapi ke bawah & sejajar dengan logo */
+        main.legal-container {
+            max-width: 580px !important;
+            width: 100% !important;
+            margin-top: 65px !important;
+            margin-bottom: 60px !important;
+            margin-left: calc(50% - 265px) !important;
+            margin-right: auto !important;
+            padding: 0 !important;
             color: #d1d5db;
-            line-height: 1.7;
+            line-height: 1.6;
+            font-size: 0.82rem;
+            text-align: left !important;
+            box-sizing: border-box;
         }
-        .legal-container h1 {
+        main.legal-container h1 {
             color: #ffffff;
-            font-size: 2.rem;
-            margin-bottom: 10px;
+            font-size: 1.55rem;
+            margin-top: 0;
+            margin-bottom: 14px;
             font-weight: 800;
+            text-align: left !important;
+            width: auto !important;
+            display: inline-block;
         }
-        .legal-container p.intro-text {
+        main.legal-container p.intro-text {
             color: #a1a1aa;
-            font-size: 0.9rem;
-            margin-bottom: 30px;
+            font-size: 0.82rem;
+            margin-top: 0;
+            margin-bottom: 24px;
+            text-align: left !important;
+            width: 100%;
         }
 
-        /* Layout Grid Berjajar Ke Samping seperti Featured Artists */
+        /* Layout Grid Berjajar Ke Samping di dalam kolom draf */
         .executives-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-            gap: 10px;
-            width: 50%;
+            grid-template-columns: repeat(2, minmax(150px, 1fr));
+            gap: 16px;
+            width: 100%;
             margin-top: 10px;
         }
         .exec-card {
@@ -57,37 +72,54 @@
         /* Kotak Keterangan Warna Merah seperti Artist Cards */
         .exec-info-box {
             background-color: #ff0000;
-            padding: 4px;
-            text-align: center;
+            padding: 10px 8px;
+            text-align: center !important;
             color: #ffffff;
         }
         .exec-info-box h2 {
-            font-size: .68rem;
+            font-size: 0.85rem !important;
             font-weight: 700;
             margin-bottom: 4px;
             letter-spacing: 0.5px;
+            text-align: center !important;
+            width: 100%;
         }
         .exec-info-box p.title-role {
-            font-size: 0.9rem;
+            font-size: 0.78rem;
             font-weight: 600;
-            margin-bottom: 4px;
+            margin-bottom: 3px;
             opacity: 0.95;
+            text-align: center !important;
         }
         .exec-info-box p.company-name {
-            font-size: 0.8rem;
+            font-size: 0.75rem;
             opacity: 0.9;
+            margin-bottom: 0;
+            text-align: center !important;
+        }
+
+        @media (max-width: 900px) {
+            main.legal-container {
+                max-width: 100% !important;
+                margin-top: 70px !important;
+                margin-left: 0 !important;
+                padding: 0 20px !important;
+            }
+            .executives-grid {
+                grid-template-columns: 1fr;
+            }
         }
     </style>
-    <script id="Cookiebot" src="https://consent.cookiebot.com/uc.js" data-cbid="98681b56-e768-4ba2-be02-112eac0b8308"  type="text/javascript"></script>
+    <script id="Cookiebot" src="https://consent.cookiebot.com/uc.js" data-cbid="98681b56-e768-4ba2-be02-112eac0b8308" type="text/javascript"></script>
     <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-PMJVQNVLZD"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-PMJVQNVLZD"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
 
-  gtag('config', 'G-PMJVQNVLZD');
-</script>
+      gtag('config', 'G-PMJVQNVLZD');
+    </script>
 </head>
 <body>
 
@@ -127,7 +159,6 @@
 
     <!-- Main Content Area -->
     <main class="legal-container">
-        
         <h1>Executives</h1>
         <!-- Daftar Profil Eksekutif (Berjajar ke Samping) -->
         <div class="executives-grid">
@@ -157,7 +188,6 @@
             </div>
 
         </div>
-
     </main>
 
     <!-- Footer Section -->
