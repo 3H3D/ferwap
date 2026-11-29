@@ -8,13 +8,13 @@
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
-        /* Wrapper utama sejajar dengan logo & menu navigasi */
+        /* Wrapper utama sejajar kiri dengan logo & menu navigasi */
         main.legal-container {
             max-width: 780px !important;
             width: 100% !important;
             margin-top: 65px !important;
             margin-bottom: 70px !important;
-            margin-left: calc(50% - 265px) !important;
+            margin-left: calc(50% - 305px) !important;
             margin-right: auto !important;
             padding: 0 !important;
             color: #d1d5db;
@@ -44,7 +44,7 @@
 
         /* Kolom Kiri: Daftar kartu eksekutif */
         .exec-left-column {
-            flex: 0 0 240px;
+            flex: 0 0 250px;
             display: flex;
             flex-direction: column;
             gap: 24px;
@@ -52,7 +52,7 @@
         .exec-bottom-pair {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
-            gap: 16px;
+            gap: 14px;
         }
         .exec-card {
             background-color: #18181b;
@@ -64,11 +64,11 @@
         }
         .exec-img-box {
             width: 100%;
-            height: 230px;
+            height: 235px;
             background-color: #111;
         }
         .exec-bottom-pair .exec-img-box {
-            height: 150px;
+            height: 168px;
         }
         .exec-img-box img {
             width: 100%;
@@ -78,24 +78,24 @@
             display: block;
         }
 
-        /* Kotak merah di bawah foto seperti contoh */
+        /* Kotak merah di bawah foto */
         .exec-info-box {
             background-color: #e60000;
-            padding: 10px 8px;
+            padding: 10px 6px;
             text-align: center !important;
             color: #ffffff;
         }
         .exec-info-box h2 {
-            font-size: 0.85rem !important;
+            font-size: 0.82rem !important;
             font-weight: 700;
             margin: 0 0 3px 0;
-            letter-spacing: 0.3px;
+            letter-spacing: 0.2px;
             text-align: center !important;
             width: 100%;
             color: #ffffff;
         }
         .exec-info-box p.title-role {
-            font-size: 0.72rem;
+            font-size: 0.68rem;
             font-weight: 500;
             margin: 0 0 2px 0;
             line-height: 1.35;
@@ -103,7 +103,7 @@
             text-align: center !important;
         }
         .exec-info-box p.company-name {
-            font-size: 0.68rem;
+            font-size: 0.64rem;
             opacity: 0.92;
             margin: 0;
             line-height: 1.35;
@@ -183,6 +183,7 @@
             width: 100%;
             height: 100%;
             object-fit: cover;
+            object-position: top center;
             display: block;
         }
         .video-play-circle {
