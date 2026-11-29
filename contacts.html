@@ -4,84 +4,122 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contacts - Ferwap Music</title>
-    <link rel="icon" type="image/jpeg" href="ferwap.png">
+    <link rel="icon" type="image/jpeg" href="Ferwap.jpeg">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
-        .legal-container {
-            max-width: 800px;
-            margin: 60px auto;
-            padding: 0 20px;
+        /* Wrapper utama lurus ke bawah sejajar logo & ukuran teks ringkas */
+        main.legal-container {
+            max-width: 780px !important;
+            width: 100% !important;
+            margin-top: 65px !important;
+            margin-bottom: 70px !important;
+            margin-left: calc(50% - 265px) !important;
+            margin-right: auto !important;
+            padding: 0 !important;
             color: #d1d5db;
-            line-height: 1.7;
+            line-height: 1.55;
+            font-size: 0.78rem;
+            text-align: left !important;
+            box-sizing: border-box;
         }
-        .legal-container h1 {
+        main.legal-container h1 {
             color: #ffffff;
-            font-size: 2.5rem;
-            margin-bottom: 20px;
+            font-size: 1.55rem;
+            margin-top: 0;
+            margin-bottom: 8px;
             font-weight: 800;
+            text-align: left !important;
         }
-        .legal-container p {
-            margin-bottom: 25px;
-            font-size: 1.05rem;
+        main.legal-container > p {
+            margin-top: 0;
+            margin-bottom: 22px;
+            font-size: 0.78rem;
+            line-height: 1.55;
             color: #a1a1aa;
+            text-align: left !important;
         }
         .contact-box {
             background-color: #18181b;
             border: 1px solid #27272a;
-            border-radius: 8px;
-            padding: 25px;
-            margin-bottom: 20px;
-            transition: background-color 0.2s;
+            border-radius: 6px;
+            padding: 16px 18px;
+            margin-bottom: 14px;
+            transition: background-color 0.2s ease;
         }
         .contact-box:hover {
             background-color: #202023;
         }
         .contact-box h3 {
             color: #ffffff;
-            font-size: 1.2rem;
-            margin-bottom: 10px;
+            font-size: 0.88rem;
+            margin-top: 0;
+            margin-bottom: 6px;
             font-weight: 700;
             display: flex;
             align-items: center;
-            gap: 10px;
+            gap: 8px;
+            text-align: left !important;
         }
         .contact-box h3 i {
-            color: #8c4222;
+            color: #e60000;
+            font-size: 0.82rem;
         }
         .contact-box p {
-            margin-bottom: 15px;
-            font-size: 0.95rem;
+            margin-top: 0;
+            margin-bottom: 12px;
+            font-size: 0.76rem;
+            line-height: 1.55;
+            color: #a1a1aa;
+            text-align: left !important;
         }
         .btn-contact {
             display: inline-block;
-            background-color: #8c4222;
-            color: #ffffff;
+            background-color: #e60000;
+            color: #ffffff !important;
             text-decoration: none;
-            padding: 10px 20px;
-            border-radius: 6px;
-            font-size: 0.85rem;
+            padding: 7px 14px;
+            border-radius: 4px;
+            font-size: 0.72rem;
             font-weight: 700;
             letter-spacing: 0.5px;
             transition: background-color 0.2s ease;
         }
         .btn-contact:hover {
-            background-color: #a64f28;
+            background-color: #cc0000;
+        }
+        .contact-social-links a {
+            color: #ffffff !important;
+            text-decoration: none;
+            font-size: 0.76rem;
+            margin-right: 18px;
+        }
+        .contact-social-links a:hover {
+            color: #e60000 !important;
         }
         .legal-container strong {
             color: #ffffff;
         }
-    </style>
-    <script id="Cookiebot" src="https://consent.cookiebot.com/uc.js" data-cbid="98681b56-e768-4ba2-be02-112eac0b8308"  type="text/javascript"></script>
-    <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-PMJVQNVLZD"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
 
-  gtag('config', 'G-PMJVQNVLZD');
-</script>
+        @media (max-width: 900px) {
+            main.legal-container {
+                max-width: 100% !important;
+                margin-top: 40px !important;
+                margin-left: 0 !important;
+                padding: 0 20px !important;
+            }
+        }
+    </style>
+    <script id="Cookiebot" src="https://consent.cookiebot.com/uc.js" data-cbid="98681b56-e768-4ba2-be02-112eac0b8308" type="text/javascript"></script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-PMJVQNVLZD"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-PMJVQNVLZD');
+    </script>
 </head>
 <body>
 
@@ -118,31 +156,31 @@
 
     <!-- Main Content Area -->
     <main class="legal-container">
-        
+
         <h1>Contacts</h1>
         <p>Get in touch with Ferwap Music Entertainment management team for business inquiries, demo submissions, licensing, and media relations.</p>
-        
+
         <!-- Kotak Kontak 1: Umum & Manajemen -->
         <div class="contact-box">
-            <h3><i class="fa-solid fa-envelope"></i> Official Management & Demo Submissions</h3>
+            <h3><i class="fa-solid fa-envelope"></i> Official Management &amp; Demo Submissions</h3>
             <p>For general label inquiries, artist management, metadata administration, and sending private streaming demo proposals (SoundCloud/Google Drive).</p>
             <a href="https://talent.ferwap.com" class="btn-contact">DEMO</a>
         </div>
 
         <!-- Kotak Kontak 2: Perizinan / Licensing -->
         <div class="contact-box">
-            <h3><i class="fa-solid fa-file-contract"></i> Licensing & Synchronization</h3>
+            <h3><i class="fa-solid fa-file-contract"></i> Licensing &amp; Synchronization</h3>
             <p>For official synchronization permissions, media commercial use, and catalog licensing requests.</p>
-            <a href="mailto:ferwapmusic.info@gmail.com" class="btn-contact">REQUEST LICENSING »</a>
+            <a href="mailto:ferwapmusic.info@gmail.com" class="btn-contact">REQUEST LICENSING &raquo;</a>
         </div>
 
         <!-- Kotak Kontak 3: Sosial Media -->
         <div class="contact-box">
-            <h3><i class="fa-solid fa-share-nodes"></i> Social Media & Community</h3>
+            <h3><i class="fa-solid fa-share-nodes"></i> Social Media &amp; Community</h3>
             <p>Connect and stay updated with our official artist releases and announcements across social networks:</p>
-            <p style="margin-bottom: 0;">
-                <a href="https://www.facebook.com/ferwapmusic" target="_blank" style="color: #ffffff; text-decoration: none; margin-right: 20px;"><i class="fa-brands fa-facebook-f"></i> Facebook</a>
-                <a href="https://www.instagram.com/ferwapmusic" target="_blank" style="color: #ffffff; text-decoration: none;"><i class="fa-brands fa-instagram"></i> Instagram</a>
+            <p class="contact-social-links" style="margin-bottom: 0;">
+                <a href="https://www.facebook.com/ferwapmusic" target="_blank"><i class="fa-brands fa-facebook-f"></i> Facebook</a>
+                <a href="https://www.instagram.com/ferwapmusic" target="_blank"><i class="fa-brands fa-instagram"></i> Instagram</a>
             </p>
         </div>
 
