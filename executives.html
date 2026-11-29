@@ -8,12 +8,12 @@
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
-        /* Gaya kolom draf agar turun lurus rapi ke bawah & sejajar dengan logo */
+        /* Wrapper utama sejajar dengan logo & menu navigasi */
         main.legal-container {
-            max-width: 580px !important;
+            max-width: 780px !important;
             width: 100% !important;
             margin-top: 65px !important;
-            margin-bottom: 60px !important;
+            margin-bottom: 70px !important;
             margin-left: calc(50% - 265px) !important;
             margin-right: auto !important;
             padding: 0 !important;
@@ -25,53 +25,62 @@
         }
         main.legal-container h1 {
             color: #ffffff;
-            font-size: 1.55rem;
+            font-size: 1.6rem;
             margin-top: 0;
-            margin-bottom: 14px;
+            margin-bottom: 20px;
             font-weight: 800;
             text-align: left !important;
             width: auto !important;
             display: inline-block;
         }
-        main.legal-container p.intro-text {
-            color: #a1a1aa;
-            font-size: 0.82rem;
-            margin-top: 0;
-            margin-bottom: 24px;
-            text-align: left !important;
+
+        /* Layout 2 kolom: kiri kartu eksekutif, kanan info & featured video */
+        .exec-page-layout {
+            display: flex;
+            align-items: flex-start;
+            gap: 48px;
             width: 100%;
         }
 
-        /* Layout Grid Berjajar Ke Samping di dalam kolom draf */
-        .executives-grid {
+        /* Kolom Kiri: Daftar kartu eksekutif */
+        .exec-left-column {
+            flex: 0 0 240px;
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+        .exec-bottom-pair {
             display: grid;
-            grid-template-columns: repeat(2, minmax(150px, 1fr));
+            grid-template-columns: repeat(2, 1fr);
             gap: 16px;
-            width: 100%;
-            margin-top: 10px;
         }
         .exec-card {
             background-color: #18181b;
-            border-radius: 8px;
+            border-radius: 0;
             overflow: hidden;
             border: 1px solid #27272a;
-            box-shadow: 0 8px 20px rgba(0,0,0,0.5);
             display: flex;
             flex-direction: column;
         }
         .exec-img-box {
             width: 100%;
-            height: 200px;
+            height: 230px;
+            background-color: #111;
+        }
+        .exec-bottom-pair .exec-img-box {
+            height: 150px;
         }
         .exec-img-box img {
             width: 100%;
             height: 100%;
             object-fit: cover;
+            object-position: top center;
             display: block;
         }
-        /* Kotak Keterangan Warna Merah seperti Artist Cards */
+
+        /* Kotak merah di bawah foto seperti contoh */
         .exec-info-box {
-            background-color: #ff0000;
+            background-color: #e60000;
             padding: 10px 8px;
             text-align: center !important;
             color: #ffffff;
@@ -79,23 +88,126 @@
         .exec-info-box h2 {
             font-size: 0.85rem !important;
             font-weight: 700;
-            margin-bottom: 4px;
-            letter-spacing: 0.5px;
+            margin: 0 0 3px 0;
+            letter-spacing: 0.3px;
             text-align: center !important;
             width: 100%;
+            color: #ffffff;
         }
         .exec-info-box p.title-role {
-            font-size: 0.78rem;
-            font-weight: 600;
-            margin-bottom: 3px;
-            opacity: 0.95;
+            font-size: 0.72rem;
+            font-weight: 500;
+            margin: 0 0 2px 0;
+            line-height: 1.35;
+            color: #ffffff;
             text-align: center !important;
         }
         .exec-info-box p.company-name {
-            font-size: 0.75rem;
-            opacity: 0.9;
-            margin-bottom: 0;
+            font-size: 0.68rem;
+            opacity: 0.92;
+            margin: 0;
+            line-height: 1.35;
+            color: #ffffff;
             text-align: center !important;
+        }
+
+        /* Kolom Kanan: Box pertanyaan & Featured Video */
+        .exec-right-column {
+            flex: 1;
+            min-width: 200px;
+            max-width: 260px;
+            display: flex;
+            flex-direction: column;
+            gap: 28px;
+        }
+        .exec-side-box h3 {
+            color: #e60000;
+            font-size: 0.95rem;
+            font-weight: 700;
+            margin: 0 0 8px 0;
+            line-height: 1.35;
+            text-align: left !important;
+        }
+        .exec-side-box p {
+            color: #d1d5db;
+            font-size: 0.78rem;
+            margin: 0 0 10px 0;
+            line-height: 1.5;
+            text-align: left !important;
+        }
+        .exec-side-box ul {
+            margin: 0 0 14px 0;
+            padding-left: 16px;
+            color: #d1d5db;
+            font-size: 0.76rem;
+            line-height: 1.55;
+        }
+        .exec-side-box li {
+            margin-bottom: 4px;
+        }
+        .exec-cta-btn {
+            display: inline-block;
+            background-color: #e60000;
+            color: #ffffff !important;
+            text-decoration: none;
+            font-size: 0.76rem;
+            font-weight: 700;
+            padding: 7px 14px;
+            border-radius: 2px;
+        }
+        .exec-cta-btn:hover {
+            background-color: #cc0000;
+        }
+
+        .featured-video-title {
+            color: #e60000 !important;
+            font-size: 0.95rem !important;
+            font-weight: 700;
+            margin: 0 0 10px 0;
+            text-align: left !important;
+        }
+        .video-thumb-card {
+            display: block;
+            text-decoration: none;
+            background-color: #18181b;
+            border: 1px solid #27272a;
+        }
+        .video-thumb-box {
+            position: relative;
+            width: 100%;
+            height: 135px;
+            overflow: hidden;
+            background-color: #111;
+        }
+        .video-thumb-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .video-play-circle {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            background: rgba(0, 0, 0, 0.72);
+            border: 2px solid #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #ffffff;
+            font-size: 0.95rem;
+        }
+        .video-caption-red {
+            background-color: #e60000;
+            color: #ffffff;
+            padding: 8px 10px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            line-height: 1.35;
         }
 
         @media (max-width: 900px) {
@@ -105,8 +217,15 @@
                 margin-left: 0 !important;
                 padding: 0 20px !important;
             }
-            .executives-grid {
-                grid-template-columns: 1fr;
+            .exec-page-layout {
+                flex-direction: column;
+                gap: 32px;
+            }
+            .exec-left-column,
+            .exec-right-column {
+                flex: none;
+                width: 100%;
+                max-width: 100%;
             }
         }
     </style>
@@ -123,7 +242,7 @@
 </head>
 <body>
 
-    <!-- Top Header Bar (Logo Ferwap di Kanan Atas) -->
+    <!-- Top Header Bar -->
     <header class="top-header">
         <div class="brand-top-right">
             <span class="sony-logo">Ferwap</span>
@@ -160,33 +279,75 @@
     <!-- Main Content Area -->
     <main class="legal-container">
         <h1>Executives</h1>
-        <!-- Daftar Profil Eksekutif (Berjajar ke Samping) -->
-        <div class="executives-grid">
-            
-            <!-- Profil 1: Efer Totouw -->
-            <div class="exec-card">
-                <div class="exec-img-box">
-                    <img src="Ferrson.F.jpeg" alt="Efer Totouw">
+
+        <div class="exec-page-layout">
+            <!-- Kolom Kiri: Kartu Eksekutif -->
+            <div class="exec-left-column">
+                <!-- Kartu Utama Atas -->
+                <div class="exec-card">
+                    <div class="exec-img-box">
+                        <img src="Ferrson.F.jpeg" alt="Efer Totouw">
+                    </div>
+                    <div class="exec-info-box">
+                        <h2>Efer Totouw</h2>
+                        <p class="title-role">Executive Founder</p>
+                        <p class="company-name">Ferwap Music Entertainment</p>
+                    </div>
                 </div>
-                <div class="exec-info-box">
-                    <h2>Efer Totouw</h2>
-                    <p class="title-role">Executive Founder</p>
-                    <p class="company-name">Ferwap Music Entertainment</p>
+
+                <!-- Baris Bawah (2 Kartu Berdampingan) -->
+                <div class="exec-bottom-pair">
+                    <div class="exec-card">
+                        <div class="exec-img-box">
+                            <img src="3H3D.jpeg" alt="Abednego Totouw">
+                        </div>
+                        <div class="exec-info-box">
+                            <h2>Abednego Totouw</h2>
+                            <p class="title-role">Executive Management</p>
+                            <p class="company-name">Ferwap Music Entertainment</p>
+                        </div>
+                    </div>
+
+                    <div class="exec-card">
+                        <div class="exec-img-box">
+                            <img src="Ferwap.jpeg" alt="Ferwap Music Entertainment">
+                        </div>
+                        <div class="exec-info-box">
+                            <h2>Ferwap Music</h2>
+                            <p class="title-role">Independent Label</p>
+                            <p class="company-name">Ferwap Music Entertainment</p>
+                        </div>
+                    </div>
                 </div>
             </div>
 
-            <!-- Profil 2: Abednego Totouw -->
-            <div class="exec-card">
-                <div class="exec-img-box">
-                    <img src="3H3D.jpeg" alt="Abednego Totouw">
+            <!-- Kolom Kanan: Info & Featured Video -->
+            <div class="exec-right-column">
+                <div class="exec-side-box">
+                    <h3>Have a Question for Ferwap Music?</h3>
+                    <p>Visit our FAQ page for information regarding:</p>
+                    <ul>
+                        <li>Demo submissions</li>
+                        <li>Music distribution</li>
+                        <li>Artist &amp; label inquiries</li>
+                        <li>Press contacts &amp; more</li>
+                    </ul>
+                    <a href="faq" class="exec-cta-btn">View Our FAQs &rsaquo;</a>
                 </div>
-                <div class="exec-info-box">
-                    <h2>Abednego Totouw</h2>
-                    <p class="title-role">Executive Management</p>
-                    <p class="company-name">Ferwap Music Entertainment</p>
+
+                <div class="exec-side-box">
+                    <h3 class="featured-video-title">Featured Artist</h3>
+                    <a href="https://3h3dofficial.web.id" target="_blank" class="video-thumb-card">
+                        <div class="video-thumb-box">
+                            <img src="3H3D.jpeg" alt="3H3D Official">
+                            <div class="video-play-circle">
+                                <i class="fa-solid fa-play"></i>
+                            </div>
+                        </div>
+                        <div class="video-caption-red">3H3D — Official Artist Profile</div>
+                    </a>
                 </div>
             </div>
-
         </div>
     </main>
 
