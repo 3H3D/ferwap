@@ -8,45 +8,59 @@
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
-        /* Gaya tambahan khusus halaman teks legal agar mudah dibaca */
-        .legal-container {
-            max-width: 800px;
-            margin: 60px auto;
-            padding: 0 20px;
+        /* Gaya khusus halaman draf legal agar turun lurus rapi ke bawah */
+        main.legal-container {
+            max-width: 640px !important;
+            width: 100%;
+            margin-top: 120px !important;
+            margin-bottom: 60px !important;
+            margin-left: calc(50% - 320px) !important;
+            margin-right: auto !important;
+            padding: 0 20px !important;
             color: #d1d5db;
             line-height: 1.7;
+            text-align: left !important;
+            box-sizing: border-box;
         }
-        .legal-container h1 {
+        main.legal-container h1 {
             color: #ffffff;
             font-size: 2.5rem;
+            margin-top: 0;
             margin-bottom: 20px;
             font-weight: 800;
+            text-align: left !important;
         }
-        .legal-container p {
+        main.legal-container h3 {
+            color: #ffffff;
+            margin-top: 28px;
+            margin-bottom: 12px;
+            font-size: 1.2rem;
+            text-align: left !important;
+        }
+        main.legal-container p {
             margin-bottom: 20px;
             font-size: 1.05rem;
+            text-align: left !important;
         }
-        .legal-container ul {
+        main.legal-container ul {
             margin-bottom: 30px;
             padding-left: 20px;
+            text-align: left !important;
         }
-        .legal-container li {
+        main.legal-container li {
             margin-bottom: 15px;
             font-size: 1rem;
+            text-align: left !important;
         }
-        .legal-container strong {
+        main.legal-container strong {
             color: #ffffff;
         }
-        .back-home {
-            display: inline-block;
-            margin-bottom: 30px;
-            color: #ffffff;
-            text-decoration: none;
-            font-weight: 600;
-            transition: opacity 0.2s;
-        }
-        .back-home:hover {
-            opacity: 0.7;
+        @media (max-width: 900px) {
+            main.legal-container {
+                max-width: 100% !important;
+                margin-top: 130px !important;
+                margin-left: 0 !important;
+            }
         }
     </style>
     <script id="Cookiebot" src="https://consent.cookiebot.com/uc.js" data-cbid="98681b56-e768-4ba2-be02-112eac0b8308" type="text/javascript"></script>
@@ -96,19 +110,17 @@
         </nav>
     </section>
 
-    <!-- Main Content Area -->
+    <!-- Main Content Area (Seluruh draf turun lurus ke bawah tanpa terkecuali) -->
     <main class="legal-container">
-        <div class="draft-column">
-            <h1>Privacy Policy</h1>
-            <p>Ferwap Music Entertainment is fully committed to protecting the privacy and security of personal data provided by our website visitors, business partners, and artists. This Privacy Policy outlines how we collect, use, and safeguard your information:</p>
-            
-            <ul>
-                <li><strong>Data Collection:</strong> We collect personal information that you voluntarily provide when completing demo submission forms, subscribing to our newsletter, or reaching out via our contact channels. This data may include your full name, email address, portfolio/music links, and contact details.</li>
-                <li><strong>Use of Information:</strong> Collected information is used strictly for professional communication, A&amp;R demo evaluations, audio licensing processing, service updates, and improving overall user experience on our platform.</li>
-                <li><strong>Data Security &amp; Protection:</strong> We implement appropriate technical and organizational security measures to protect your personal data against unauthorized access, disclosure, alteration, or destruction. We do not sell, rent, or trade your personal information to third parties without your explicit consent, unless required by law.</li>
-                <li><strong>User Rights:</strong> You reserve the right to request access to, correction of, or deletion of your personal data stored in our systems at any time by contacting our support team through our official channels.</li>
-            </ul>
-        </div>
+        <h1>Privacy Policy</h1>
+        <p>Ferwap Music Entertainment is fully committed to protecting the privacy and security of personal data provided by our website visitors, business partners, and artists. This Privacy Policy outlines how we collect, use, and safeguard your information:</p>
+        
+        <ul>
+            <li><strong>Data Collection:</strong> We collect personal information that you voluntarily provide when completing demo submission forms, subscribing to our newsletter, or reaching out via our contact channels. This data may include your full name, email address, portfolio/music links, and contact details.</li>
+            <li><strong>Use of Information:</strong> Collected information is used strictly for professional communication, A&amp;R demo evaluations, audio licensing processing, service updates, and improving overall user experience on our platform.</li>
+            <li><strong>Data Security &amp; Protection:</strong> We implement appropriate technical and organizational security measures to protect your personal data against unauthorized access, disclosure, alteration, or destruction. We do not sell, rent, or trade your personal information to third parties without your explicit consent, unless required by law.</li>
+            <li><strong>User Rights:</strong> You reserve the right to request access to, correction of, or deletion of your personal data stored in our systems at any time by contacting our support team through our official channels.</li>
+        </ul>
         
         <h3>Cookies and Tracking Technologies</h3>
         <p>Our website uses cookies and similar tracking technologies to enhance user experience, analyze site traffic, and manage cookie consent preferences through Cookiebot. Cookies are small text files stored on your device. You can manage or withdraw your consent at any time through our cookie banner settings.</p>
