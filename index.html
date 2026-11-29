@@ -22,6 +22,36 @@
 
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Kecilkan lagi wadah/card gambar slider tanpa mengubah efek menyatu */
+        .hero-image-box {
+            max-width: 310px !important;
+            width: 100% !important;
+            height: 275px !important;
+            margin: 0 auto !important;
+        }
+        .hero-image-box .hero-img {
+            width: 100% !important;
+            height: 100% !important;
+            object-fit: cover !important;
+            object-position: top center !important;
+            display: block !important;
+        }
+        .artist-label-text {
+            font-size: 1.05rem !important;
+        }
+
+        @media (max-width: 900px) {
+            .hero-image-box {
+                max-width: 225px !important;
+                width: 100% !important;
+                height: 195px !important;
+            }
+            .artist-label-text {
+                font-size: 0.92rem !important;
+            }
+        }
+    </style>
     <script id="Cookiebot" src="https://consent.cookiebot.com/uc.js" data-cbid="98681b56-e768-4ba2-be02-112eac0b8308" type="text/javascript"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-PMJVQNVLZD"></script>
@@ -103,4 +133,4 @@
 
     <script src="js/main.js"></script>
 </body>
-</html>ini juga cartnya bisa di kecil sedikit
+</html>
