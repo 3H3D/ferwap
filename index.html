@@ -23,100 +23,32 @@
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
-        /* Layout hero menyatu dengan latar hitam ala referensi */
-        .hero-container {
-            position: relative !important;
-            background-color: #000000 !important;
-            overflow: hidden !important;
-        }
-        .slide-content {
-            position: relative !important;
-            max-width: 1120px !important;
-            width: 100% !important;
-            margin: 10px auto 35px auto !important;
-            min-height: 360px !important;
-            display: flex !important;
-            align-items: center !important;
-            justify-content: center !important;
-            padding: 0 50px !important;
-            box-sizing: border-box !important;
-        }
-        .artist-label-text {
-            position: relative !important;
-            z-index: 3 !important;
-            color: #ffffff !important;
-            font-size: 1.45rem !important;
-            font-weight: 700 !important;
-            letter-spacing: 0.4px !important;
-            margin-right: 36px !important;
-            text-align: left !important;
-            white-space: nowrap !important;
-        }
+        /* Perkecil sedikit kotak/gambar slide & kecilkan lagi nama panggung */
         .hero-image-box {
-            position: relative !important;
-            max-width: 460px !important;
+            max-width: 300px !important;
             width: 100% !important;
-            margin: 0 !important;
-            background: transparent !important;
+            margin: 0 auto !important;
         }
         .hero-image-box .hero-img {
             width: 100% !important;
-            height: 330px !important;
+            max-height: 250px !important;
             object-fit: cover !important;
             object-position: top center !important;
             display: block !important;
-            -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 18%, #000 82%, transparent 100%), linear-gradient(to bottom, #000 72%, transparent 100%);
-            -webkit-mask-composite: source-in;
-            mask-image: linear-gradient(to right, transparent 0%, #000 18%, #000 82%, transparent 100%), linear-gradient(to bottom, #000 72%, transparent 100%);
-            mask-composite: intersect;
         }
-        .hero-dots {
-            position: relative !important;
-            z-index: 3 !important;
-            margin-top: 12px !important;
-            display: flex !important;
-            justify-content: center !important;
-            gap: 8px !important;
-        }
-        .slider-arrow {
-            position: absolute !important;
-            top: 50% !important;
-            transform: translateY(-50%) !important;
-            z-index: 4 !important;
-            background: transparent !important;
-            border: none !important;
-            color: #9ca3af !important;
-            font-size: 1.5rem !important;
-            cursor: pointer !important;
-            padding: 8px 12px !important;
-        }
-        .slider-arrow:hover {
-            color: #ffffff !important;
-        }
-        .arrow-left {
-            left: 10px !important;
-        }
-        .arrow-right {
-            right: 10px !important;
+        .artist-label-text {
+            font-size: 0.85rem !important;
         }
 
         @media (max-width: 768px) {
-            .slide-content {
-                flex-direction: column !important;
-                min-height: 300px !important;
-                padding: 0 36px !important;
-                gap: 12px !important;
-            }
-            .artist-label-text {
-                margin-right: 0 !important;
-                font-size: 1.15rem !important;
-                text-align: center !important;
-            }
             .hero-image-box {
-                max-width: 280px !important;
+                max-width: 215px !important;
             }
             .hero-image-box .hero-img {
-                height: 230px !important;
+                max-height: 185px !important;
+            }
+            .artist-label-text {
+                font-size: 0.78rem !important;
             }
         }
     </style>
