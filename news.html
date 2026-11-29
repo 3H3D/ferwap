@@ -4,38 +4,74 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>News - Ferwap Music</title>
-    <link rel="icon" type="image/jpeg" href="ferwap.png">
+    <link rel="icon" type="image/jpeg" href="Ferwap.jpeg">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
-        .legal-container {
-            max-width: 800px;
-            margin: 40px auto;
-            padding: 0 20px;
+        /* Kerangka tata letak dikunci sejak awal agar posisi konsisten saat dirender */
+        main.legal-container {
+            max-width: 780px !important;
+            width: 100% !important;
+            min-height: 220px;
+            margin-top: 65px !important;
+            margin-bottom: 70px !important;
+            margin-left: calc(50% - 265px) !important;
+            margin-right: auto !important;
+            padding: 0 !important;
             color: #d1d5db;
-            line-height: 1.7;
+            line-height: 1.55;
+            font-size: 0.78rem;
+            text-align: left !important;
+            box-sizing: border-box;
         }
-        .legal-container h1 {
+        main.legal-container h1 {
             color: #ffffff;
-            font-size: 2.2rem;
-            margin-bottom: 5px;
+            font-size: 1.55rem;
+            margin-top: 0;
+            margin-bottom: 6px;
             font-weight: 800;
+            text-align: left !important;
         }
-        .legal-container p.intro-text {
+        main.legal-container p.intro-text {
             color: #a1a1aa;
-            font-size: 0.95rem;
-            margin-bottom: 30px;
+            font-size: 0.78rem;
+            margin-top: 0;
+            margin-bottom: 24px;
+            line-height: 1.5;
+            max-width: 480px;
+            text-align: left !important;
         }
 
-        /* Pesan Kosong Saat Belum Ada Berita */
+        /* Wadah daftar berita (siap diisi statis maupun dari database) */
+        .news-feed {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+            max-width: 480px;
+            text-align: left !important;
+        }
         .no-news-message {
-            padding: 40px 20px;
-            background: #111827;
-            border: 1px solid #27272a;
-            border-radius: 8px;
-            text-align: center;
+            padding: 0;
+            background: transparent;
+            border: none;
             color: #a1a1aa;
-            font-size: 0.95rem;
+            font-size: 0.76rem;
+            line-height: 1.55;
+            text-align: left !important;
+        }
+
+        @media (max-width: 900px) {
+            main.legal-container {
+                max-width: 100% !important;
+                min-height: 180px;
+                margin-top: 40px !important;
+                margin-left: 0 !important;
+                padding: 0 20px !important;
+            }
+            main.legal-container p.intro-text,
+            .news-feed {
+                max-width: 100%;
+            }
         }
     </style>
     <script id="Cookiebot" src="https://consent.cookiebot.com/uc.js" data-cbid="98681b56-e768-4ba2-be02-112eac0b8308" type="text/javascript"></script>
@@ -84,13 +120,14 @@
 
     <!-- Main Content Area -->
     <main class="legal-container">
-        
+
         <h1>News</h1>
         <p class="intro-text">Official statements and announcements from Ferwap Music Entertainment.</p>
-        
-        <!-- Pesan ketika belum ada berita resmi -->
-        <div class="no-news-message">
-            <p>No official news or announcements available at this time. Please check back later for future updates.</p>
+
+        <div class="news-feed" id="newsFeed">
+            <div class="no-news-message">
+                <p>No official news or announcements available at this time. Please check back later for future updates.</p>
+            </div>
         </div>
 
     </main>
