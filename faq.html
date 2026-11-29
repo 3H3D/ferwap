@@ -49,7 +49,7 @@
         .faq-section-title {
             font-size: 0.85rem;
             font-weight: 700;
-            margin: 20px 0 10px 0;
+            margin: 22px 0 10px 0;
             color: #ffffff;
             letter-spacing: 0.3px;
             text-align: left !important;
@@ -60,24 +60,22 @@
         .faq-container-box {
             display: flex;
             flex-direction: column;
-            gap: 8px;
+            gap: 10px;
             width: 100%;
         }
 
-        /* Gaya Kotak FAQ ringkas (tanpa JS) */
+        /* Tanpa blok kotak latar belakang, langsung di atas latar hitam polos */
         .faq-item {
-            background-color: #18181b;
-            border: 1px solid #27272a;
-            border-radius: 6px;
-            overflow: hidden;
-            transition: background-color 0.2s ease;
-        }
-        .faq-item:hover {
-            background-color: #202023;
+            background: transparent;
+            border: none;
+            border-bottom: 1px solid #27272a;
+            border-radius: 0;
+            padding-bottom: 10px;
+            overflow: visible;
         }
         .faq-question {
             width: 100%;
-            padding: 12px 14px;
+            padding: 6px 0;
             display: flex;
             justify-content: space-between;
             align-items: center;
@@ -92,40 +90,43 @@
             list-style: none;
             box-sizing: border-box;
         }
+        .faq-question:hover {
+            color: #e60000;
+        }
         .faq-question::-webkit-details-marker {
             display: none;
         }
         .faq-answer {
-            background-color: #121215;
+            background: transparent;
             color: #a1a1aa;
             font-size: 0.74rem;
             line-height: 1.55;
-            padding: 10px 14px 14px 14px;
-            border-top: 1px solid #27272a;
+            padding: 6px 0 4px 0;
+            border-top: none;
             text-align: left !important;
         }
         .faq-icon {
-            font-size: 0.8rem;
+            font-size: 0.78rem;
             transition: transform 0.3s ease;
             color: #a1a1aa;
             flex-shrink: 0;
         }
         details[open] .faq-icon {
             transform: rotate(45deg);
-            color: #ffffff;
+            color: #e60000;
         }
 
-        /* Sidebar Kanan */
+        /* Sidebar Kanan tanpa balok kotak */
         .faq-sidebar {
             display: flex;
             flex-direction: column;
             gap: 18px;
         }
         .sidebar-card {
-            background-color: #18181b;
-            border: 1px solid #27272a;
-            border-radius: 6px;
-            padding: 16px 14px;
+            background: transparent;
+            border: none;
+            border-radius: 0;
+            padding: 0;
             text-align: left;
         }
         .sidebar-card h3 {
@@ -299,7 +300,7 @@
 
             </div>
 
-            <!-- Kolom Kanan: Sidebar Bantuan -->
+            <!-- Kolom Kanan: Bantuan -->
             <div class="faq-sidebar">
                 <div class="sidebar-card">
                     <h3>Have a Question for Ferwap Music?</h3>
