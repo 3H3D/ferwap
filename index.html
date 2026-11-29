@@ -22,6 +22,33 @@
 
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Perkecil sedikit kotak & gambar slider di halaman utama */
+        .hero-image-box {
+            max-width: 340px !important;
+            width: 100% !important;
+            margin: 0 auto !important;
+        }
+        .hero-image-box .hero-img {
+            width: 100% !important;
+            max-height: 290px !important;
+            object-fit: cover !important;
+            object-position: top center !important;
+            display: block !important;
+        }
+        .artist-label-text {
+            font-size: 1.05rem !important;
+        }
+
+        @media (max-width: 768px) {
+            .hero-image-box {
+                max-width: 240px !important;
+            }
+            .hero-image-box .hero-img {
+                max-height: 210px !important;
+            }
+        }
+    </style>
     <script id="Cookiebot" src="https://consent.cookiebot.com/uc.js" data-cbid="98681b56-e768-4ba2-be02-112eac0b8308" type="text/javascript"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-PMJVQNVLZD"></script>
